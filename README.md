@@ -36,7 +36,6 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Australia](countries/australia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Austria](countries/austria.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Azerbaijan](countries/azerbaijan.md) | FCDO advises against all travel to parts of Azerbaijan.<br />FCDO advises against all but essential travel to parts of Azerbaijan. |
-| 🟢 | [Bahamas](countries/bahamas.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Bahrain](countries/bahrain.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Bangladesh](countries/bangladesh.md) | FCDO advises against all but essential travel to parts of Bangladesh. |
 | 🟢 | [Barbados](countries/barbados.md) | No specific FCDO travel advisories are currently active. |
@@ -47,7 +46,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Bermuda](countries/bermuda.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Bhutan](countries/bhutan.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Bolivia](countries/bolivia.md) | FCDO advises against all but essential travel to parts of Bolivia. |
-| 🟢 | [Bonaire/St Eustatius/Saba](countries/bonaire-st-eustatius-saba.md) | No specific FCDO travel advisories are currently active. |
+| 🟢 | [Bonaire/Sint Eustatius/Saba](countries/bonaire-sint-eustatius-saba.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Bosnia and Herzegovina](countries/bosnia-and-herzegovina.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Botswana](countries/botswana.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Brazil](countries/brazil.md) | FCDO advises against all but essential travel to parts of Brazil. |
@@ -161,7 +160,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | ⚠️ | [Mozambique](countries/mozambique.md) | FCDO advises against all travel to parts of Mozambique.<br />FCDO advises against all but essential travel to parts of Mozambique. |
 | ⚠️ | [Myanmar (Burma)](countries/myanmar.md) | FCDO advises against all travel to parts of Myanmar (Burma).<br />FCDO advises against all but essential travel to parts of Myanmar (Burma). |
 | 🟢 | [Namibia](countries/namibia.md) | No specific FCDO travel advisories are currently active. |
-| 🟢 | [Nauru](countries/nauru.md) | No specific FCDO travel advisories are currently active. |
+| 🟢 | [Naoero](countries/naoero.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Nepal](countries/nepal.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Netherlands](countries/netherlands.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [New Caledonia](countries/new-caledonia.md) | No specific FCDO travel advisories are currently active. |
@@ -197,6 +196,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Seychelles](countries/seychelles.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Sierra Leone](countries/sierra-leone.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Singapore](countries/singapore.md) | No specific FCDO travel advisories are currently active. |
+| 🟢 | [Sint Maarten](countries/sint-maarten.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Slovakia](countries/slovakia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Slovenia](countries/slovenia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Solomon Islands](countries/solomon-islands.md) | No specific FCDO travel advisories are currently active. |
@@ -210,7 +210,6 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [St Helena, Ascension and Tristan da Cunha](countries/st-helena-ascension-and-tristan-da-cunha.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [St Kitts and Nevis](countries/st-kitts-and-nevis.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [St Lucia](countries/st-lucia.md) | No specific FCDO travel advisories are currently active. |
-| 🟢 | [St Maarten](countries/st-maarten.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [St Martin and St Barthélemy](countries/st-martin-and-st-barthelemy.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [St Pierre & Miquelon](countries/st-pierre-and-miquelon.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [St Vincent and the Grenadines](countries/st-vincent-and-the-grenadines.md) | No specific FCDO travel advisories are currently active. |
@@ -224,6 +223,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Tajikistan](countries/tajikistan.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Tanzania](countries/tanzania.md) | FCDO advises against all but essential travel to parts of Tanzania. |
 | 🟡 | [Thailand](countries/thailand.md) | FCDO advises against all but essential travel to parts of Thailand. |
+| 🟢 | [The Bahamas](countries/the-bahamas.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [The Gambia](countries/the-gambia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Timor-Leste](countries/timor-leste.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Togo](countries/togo.md) | FCDO advises against all travel to parts of Togo.<br />FCDO advises against all but essential travel to parts of Togo. |
@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2026-11-29 10:05 UTC*
+*Last updated: 2026-11-30 11:23 UTC*
 
 ## Usage
 

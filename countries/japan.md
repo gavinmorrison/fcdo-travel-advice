@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 28 August 2026*
+*Last reviewed by FCDO: 30 November 2026*
 
 [View current FCDO travel advice for Japan](https://www.gov.uk/foreign-travel-advice/japan)
 
 ## Change History
 
 ### 2026
+
+**30 November 2026**
+<br />Updated information about pre-registering for immigration clearance and customs declaration (see ‘Visa requirements’ on 'Entry requirements’ page). 
 
 **28 August 2026**
 <br />Addition of information about flooding and heavy rain ('Safety and security' page).
