@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 13 August 2026*
+*Last reviewed by FCDO: 1 December 2026*
 
 [View current FCDO travel advice for Bosnia and Herzegovina](https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina)
 
 ## Change History
 
 ### 2026
+
+**1 December 2026**
+<br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). 
 
 **13 August 2026**
 <br />New information on wait times if travelling to and from the Schengen area from Bosnia and Herzegovina. New information that the border crossing at Gradiška has been relocated to a new facility ('Warnings and insurance' page).

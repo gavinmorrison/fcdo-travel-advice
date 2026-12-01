@@ -4,13 +4,19 @@ FCDO advises against all travel to parts of Palestine.
 
 FCDO advises against all but essential travel to parts of Palestine.
 
-*Last reviewed by FCDO: 18 November 2026*
+*Last reviewed by FCDO: 1 December 2026*
 
 [View current FCDO travel advice for Palestine](https://www.gov.uk/foreign-travel-advice/palestine)
 
 ## Change History
 
 ### 2026
+
+**1 December 2026**
+<br />Updated information about location of recent violent incidents (‘Regional risks’ page).
+
+**30 November 2026**
+<br />Updated information about location of recent violent incidents (‘Regional risks’ page).
 
 **18 November 2026**
 <br />Updated information about regional tensions (‘Warnings and insurance’ page).

@@ -2,13 +2,19 @@
 
 FCDO advises against all travel to Russia.
 
-*Last reviewed by FCDO: 18 September 2026*
+*Last reviewed by FCDO: 1 December 2026*
 
 [View current FCDO travel advice for Russia](https://www.gov.uk/foreign-travel-advice/russia)
 
 ## Change History
 
 ### 2026
+
+**1 December 2026**
+<br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).
+
+**30 November 2026**
+<br />Updated information about land border crossings ('Safety and security' page).
 
 **18 September 2026**
 <br />Updated information about drone attacks leading to short-notice restrictions on airspace use and airport operations (‘Warnings and insurance’ and ‘Safety and security’ pages).

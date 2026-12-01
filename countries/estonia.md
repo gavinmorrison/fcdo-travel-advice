@@ -2,13 +2,21 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 11 August 2026*
+*Last reviewed by FCDO: 1 December 2026*
 
 [View current FCDO travel advice for Estonia](https://www.gov.uk/foreign-travel-advice/estonia)
 
 ## Change History
 
 ### 2026
+
+**1 December 2026**
+<br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). 
+
+**30 November 2026**
+<br />New information about the closure of Estonia’s border with Russia and updated information about drone incidents (‘Entry requirements’ and ‘Safety and security’ pages).
+
+
 
 **11 August 2026**
 <br />Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).  

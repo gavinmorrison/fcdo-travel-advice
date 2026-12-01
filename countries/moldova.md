@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to parts of Moldova.
 
-*Last reviewed by FCDO: 4 November 2026*
+*Last reviewed by FCDO: 1 December 2026*
 
 [View current FCDO travel advice for Moldova](https://www.gov.uk/foreign-travel-advice/moldova)
 
 ## Change History
 
 ### 2026
+
+**1 December 2026**
+<br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).
 
 **4 November 2026**
 <br />This travel advice has been reviewed for accuracy with changes made throughout, including updated information about visa requirements, land border crossings, entering Moldova from Ukraine, political situation, humanitarian support workers, crime, using cameras, money and taxi's ('Entry requirements' and 'Safety and security' pages). 
