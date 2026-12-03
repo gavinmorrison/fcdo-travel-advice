@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 10 August 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Fiji](https://www.gov.uk/foreign-travel-advice/fiji)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).
 
 **10 August 2026**
 <br />Removal of information about Tropical Cyclone Vaianu (‘Warnings and Insurance’ page).

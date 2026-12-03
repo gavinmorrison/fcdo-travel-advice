@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 1 December 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Finland](https://www.gov.uk/foreign-travel-advice/finland)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />New information about drone activity and emergency alerts in Finland (see ‘Drone activity’ on the ‘Safety and security’ page).
 
 **1 December 2026**
 <br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). 

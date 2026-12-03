@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Papua New Guinea.
 
-*Last reviewed by FCDO: 17 August 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Papua New Guinea](https://www.gov.uk/foreign-travel-advice/papua-new-guinea)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).
 
 **17 August 2026**
 <br />Updated information about interruptions to the supply of water and electricity (‘Warnings and insurance’ page).

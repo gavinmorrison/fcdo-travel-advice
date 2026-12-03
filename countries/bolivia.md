@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Bolivia.
 
-*Last reviewed by FCDO: 22 September 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Bolivia](https://www.gov.uk/foreign-travel-advice/bolivia)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />Addition of information about an ongoing public transport strike ('Warnings and insurance’ page).
 
 **22 September 2026**
 <br />Updated information about the State of Emergency ('Warnings and insurance' page). 

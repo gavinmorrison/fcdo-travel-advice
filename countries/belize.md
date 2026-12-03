@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 5 November 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Belize](https://www.gov.uk/foreign-travel-advice/belize)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />Removal of information following the end of a 30-day State of Emergency, as announced by the Government of Belize ('Warnings and insurance' page).
 
 **5 November 2026**
 <br />New information following the Government of Belize announcing a 30-day State of Emergency ('Warnings and insurance' page). 

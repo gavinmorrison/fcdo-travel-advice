@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 27 August 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for China](https://www.gov.uk/foreign-travel-advice/china)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page).
 
 **27 August 2026**
 <br />"Updated information on Warnings and insurance"

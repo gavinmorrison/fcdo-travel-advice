@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 11 November 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Trinidad and Tobago](https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />Updated information about LGBT+ travellers (‘Safety and security’ page).
 
 **11 November 2026**
 <br />New information about Arrival/Departure card (‘Entry requirements’ page).

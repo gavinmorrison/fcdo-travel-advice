@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 19 March 2026*
+*Last reviewed by FCDO: 2 December 2026*
 
 [View current FCDO travel advice for Samoa](https://www.gov.uk/foreign-travel-advice/samoa)
 
 ## Change History
 
 ### 2026
+
+**2 December 2026**
+<br />New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).
 
 **19 March 2026**
 <br />Updated information about global travel impacts due to escalation in the Middle East (‘Warnings and insurance’ page).
