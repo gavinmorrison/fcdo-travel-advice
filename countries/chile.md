@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 30 November 2026*
+*Last reviewed by FCDO: 3 December 2026*
 
 [View current FCDO travel advice for Chile](https://www.gov.uk/foreign-travel-advice/chile)
 
 ## Change History
 
 ### 2026
+
+**3 December 2026**
+<br />Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page).
 
 **30 November 2026**
 <br />Addition of information about El Niño weather alert (‘Warnings and insurance’ page).

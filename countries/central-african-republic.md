@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to parts of Central African Republic.
 
-*Last reviewed by FCDO: 28 May 2026*
+*Last reviewed by FCDO: 3 December 2026*
 
 [View current FCDO travel advice for Central African Republic](https://www.gov.uk/foreign-travel-advice/central-african-republic)
 
 ## Change History
 
 ### 2026
+
+**3 December 2026**
+<br />New information about the UK’s Returning Workers Scheme and updated information on political situation ('Safety and security' and 'Health' pages).
 
 **28 May 2026**
 <br />Addition of information about a declaration of an Ebola outbreak in DRC on 15 May (‘Health page’).
