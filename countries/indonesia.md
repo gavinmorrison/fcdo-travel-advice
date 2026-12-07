@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 3 December 2026*
+*Last reviewed by FCDO: 7 December 2026*
 
 [View current FCDO travel advice for Indonesia](https://www.gov.uk/foreign-travel-advice/indonesia)
 
 ## Change History
 
 ### 2026
+
+**7 December 2026**
+<br />Removal of update on protests and travel disruption in the Papua region (Warnings and insurance)
 
 **3 December 2026**
 <br />Reports of protests and travel disruption in the Papua region (Warnings and insurance)
