@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 2 December 2026*
+*Last reviewed by FCDO: 8 December 2026*
 
 [View current FCDO travel advice for The Gambia](https://www.gov.uk/foreign-travel-advice/the-gambia)
 
 ## Change History
 
 ### 2026
+
+**8 December 2026**
+<br />Removal of information about presidential elections (‘Warnings and insurance’ page).
 
 **2 December 2026**
 <br />Updated information about upcoming presidential elections (‘Warnings and insurance’ page).
