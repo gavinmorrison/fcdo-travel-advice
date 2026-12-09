@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 14 May 2026*
+*Last reviewed by FCDO: 9 December 2026*
 
 [View current FCDO travel advice for South Korea](https://www.gov.uk/foreign-travel-advice/south-korea)
 
 ## Change History
 
 ### 2026
+
+**9 December 2026**
+<br />Updated information on K-ETA exemptions (‘Entry requirements’ page).
 
 **14 May 2026**
 <br />Updated information about submitting e-Arrivals cards when arriving in Korea (‘Entry requirements’ page).

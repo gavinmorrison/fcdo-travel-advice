@@ -4,13 +4,16 @@ FCDO advises against all travel to parts of Lebanon.
 
 FCDO advises against all but essential travel to parts of Lebanon.
 
-*Last reviewed by FCDO: 4 December 2026*
+*Last reviewed by FCDO: 8 December 2026*
 
 [View current FCDO travel advice for Lebanon](https://www.gov.uk/foreign-travel-advice/lebanon)
 
 ## Change History
 
 ### 2026
+
+**8 December 2026**
+<br />New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)
 
 **4 December 2026**
 <br />New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page) 

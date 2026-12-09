@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Ghana.
 
-*Last reviewed by FCDO: 4 November 2026*
+*Last reviewed by FCDO: 8 December 2026*
 
 [View current FCDO travel advice for Ghana](https://www.gov.uk/foreign-travel-advice/ghana)
 
 ## Change History
 
 ### 2026
+
+**8 December 2026**
+<br />New information about electronic visa (e-visa) option ('Entry requirements' page).
 
 **4 November 2026**
 <br />Updated information about Ebola screening in Ghana (‘Entry requirements’ page).
