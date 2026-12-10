@@ -2,13 +2,19 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 3 November 2026*
+*Last reviewed by FCDO: 10 December 2026*
 
 [View current FCDO travel advice for Paraguay](https://www.gov.uk/foreign-travel-advice/paraguay)
 
 ## Change History
 
 ### 2026
+
+**10 December 2026**
+<br />Updated information about a severe storm on 8 December ('Warnings and insurance' page)
+
+**9 December 2026**
+<br />Addition of information and advice following a severe storm on 8 November (Warnings and Insurance Page)
 
 **3 November 2026**
 <br />Update on possible demonstrations and protests in Paraguay ('Safety and security' page).
