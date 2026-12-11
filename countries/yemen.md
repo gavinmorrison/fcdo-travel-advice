@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to Yemen.
 
-*Last reviewed by FCDO: 18 November 2026*
+*Last reviewed by FCDO: 10 December 2026*
 
 [View current FCDO travel advice for Yemen](https://www.gov.uk/foreign-travel-advice/yemen)
 
 ## Change History
 
 ### 2026
+
+**10 December 2026**
+<br />New language to clarify that FCDO advice against all travel to Yemen includes Socotra Island (‘Warnings and insurance’ and 'Safety and security' pages).
 
 **18 November 2026**
 <br />Updated information about regional tensions (See ‘Warnings and insurance’ page). 
