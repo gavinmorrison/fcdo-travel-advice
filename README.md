@@ -62,7 +62,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Cape Verde](countries/cape-verde.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Cayman Islands](countries/cayman-islands.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Central African Republic](countries/central-african-republic.md) | FCDO advises against all travel to parts of Central African Republic. |
-| ⚠️ | [Chad](countries/chad.md) | FCDO advises against all travel to parts of Chad. |
+| ⚠️ | [Chad](countries/chad.md) | FCDO advises against all travel to parts of Chad.<br />FCDO advises against all but essential travel to parts of Chad. |
 | 🟢 | [Chile](countries/chile.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [China](countries/china.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Colombia](countries/colombia.md) | FCDO advises against all but essential travel to parts of Colombia. |
@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2026-12-13 15:48 UTC*
+*Last updated: 2026-12-14 17:07 UTC*
 
 ## Usage
 

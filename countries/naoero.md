@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 2 December 2026*
+*Last reviewed by FCDO: 14 December 2026*
 
 [View current FCDO travel advice for Naoero](https://www.gov.uk/foreign-travel-advice/naoero)
 
 ## Change History
 
 ### 2026
+
+**14 December 2026**
+<br />New information about HIV entry requirements for travellers arriving from Fiji (See 'HIV testing requirements' on the 'Entry requirements' page).
 
 **2 December 2026**
 <br />New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).
