@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Ecuador.
 
-*Last reviewed by FCDO: 20 November 2026*
+*Last reviewed by FCDO: 15 December 2026*
 
 [View current FCDO travel advice for Ecuador](https://www.gov.uk/foreign-travel-advice/ecuador)
 
 ## Change History
 
 ### 2026
+
+**15 December 2026**
+<br />Updated information following the Ecuadorean government's declaration of a 90-day nationwide state of emergency due to the effects of El Niño, particularly in coastal provinces ('Warnings and insurance' and 'Safety and security' pages).
 
 **20 November 2026**
 <br />Updated information following the Ecuadorean government extending the state of emergency for a further 30 days, and updated information about drug-assisted robbery ('Warnings and insurance' and 'Safety and security' pages).

@@ -4,13 +4,16 @@ FCDO advises against all travel to parts of Lebanon.
 
 FCDO advises against all but essential travel to parts of Lebanon.
 
-*Last reviewed by FCDO: 8 December 2026*
+*Last reviewed by FCDO: 15 December 2026*
 
 [View current FCDO travel advice for Lebanon](https://www.gov.uk/foreign-travel-advice/lebanon)
 
 ## Change History
 
 ### 2026
+
+**15 December 2026**
+<br />Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra’a, Zekak al Blat, Jnah, Bir Hassan and areas of route 51. Additional information about ongoing Hizballah protests (‘Warnings and insurance’ page).
 
 **8 December 2026**
 <br />New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)
