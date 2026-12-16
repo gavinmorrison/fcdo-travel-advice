@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 5 November 2026*
+*Last reviewed by FCDO: 16 December 2026*
 
 [View current FCDO travel advice for South Africa](https://www.gov.uk/foreign-travel-advice/south-africa)
 
 ## Change History
 
 ### 2026
+
+**16 December 2026**
+<br />Updated information about electricity and water (‘Safety and security’ page).
 
 **5 November 2026**
 <br />Updated information about fraud and scams, and taxis and ride-hailing apps (‘Safety and security’ page).
