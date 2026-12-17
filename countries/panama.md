@@ -2,13 +2,17 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 9 October 2026*
+*Last reviewed by FCDO: 16 December 2026*
 
 [View current FCDO travel advice for Panama](https://www.gov.uk/foreign-travel-advice/panama)
 
 ## Change History
 
 ### 2026
+
+**16 December 2026**
+<br />Removal of information about an earthquake in Panama ('Warnings and insurance' page).
+
 
 **9 October 2026**
 <br />Information about a 7.6 earthquake in Panama (Warnings and insurance)
