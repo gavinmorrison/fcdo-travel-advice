@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 10 December 2026*
+*Last reviewed by FCDO: 17 December 2026*
 
 [View current FCDO travel advice for Paraguay](https://www.gov.uk/foreign-travel-advice/paraguay)
 
 ## Change History
 
 ### 2026
+
+**17 December 2026**
+<br />New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page).
 
 **10 December 2026**
 <br />Updated information about a severe storm on 8 December ('Warnings and insurance' page)

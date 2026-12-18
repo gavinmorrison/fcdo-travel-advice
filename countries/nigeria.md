@@ -4,13 +4,18 @@ FCDO advises against all travel to parts of Nigeria.
 
 FCDO advises against all but essential travel to parts of Nigeria.
 
-*Last reviewed by FCDO: 10 December 2026*
+*Last reviewed by FCDO: 17 December 2026*
 
 [View current FCDO travel advice for Nigeria](https://www.gov.uk/foreign-travel-advice/nigeria)
 
 ## Change History
 
 ### 2026
+
+**17 December 2026**
+<br />Updated information about overseas adoption, including restrictions on adopting children from Nigeria (‘Safety and security’ page).
+
+
 
 **10 December 2026**
 <br />This travel advice has been reviewed for accuracy with changes made throughout, including on Terrorism and Crime. Addition of information that the Ebola outbreak has been declared over (‘Safety and security’ and ‘Health’ pages).
