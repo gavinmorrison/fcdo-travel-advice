@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 17 December 2026*
+*Last reviewed by FCDO: 18 December 2026*
 
 [View current FCDO travel advice for Japan](https://www.gov.uk/foreign-travel-advice/japan)
 
 ## Change History
 
 ### 2026
+
+**18 December 2026**
+<br />Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in the region (Warnings and insurance)
 
 **17 December 2026**
 <br />Updated information about the legal system in Japan, alcohol and smoking in public places ('Safety and security' page).

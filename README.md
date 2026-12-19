@@ -65,7 +65,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | ⚠️ | [Chad](countries/chad.md) | FCDO advises against all travel to parts of Chad.<br />FCDO advises against all but essential travel to parts of Chad. |
 | 🟢 | [Chile](countries/chile.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [China](countries/china.md) | No specific FCDO travel advisories are currently active. |
-| 🟡 | [Colombia](countries/colombia.md) | FCDO advises against all but essential travel to parts of Colombia. |
+| ⚠️ | [Colombia](countries/colombia.md) | FCDO advises against all travel to parts of Colombia.<br />FCDO advises against all but essential travel to parts of Colombia. |
 | 🟢 | [Comoros](countries/comoros.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Congo](countries/congo.md) | FCDO advises against all travel to parts of Congo. |
 | 🟢 | [Cook Islands, Tokelau and Niue](countries/cook-islands-tokelau-and-niue.md) | No specific FCDO travel advisories are currently active. |
@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2026-12-18 07:57 UTC*
+*Last updated: 2026-12-19 07:41 UTC*
 
 ## Usage
 

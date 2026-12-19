@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 2 December 2026*
+*Last reviewed by FCDO: 18 December 2026*
 
 [View current FCDO travel advice for Lithuania](https://www.gov.uk/foreign-travel-advice/lithuania)
 
 ## Change History
 
 ### 2026
+
+**18 December 2026**
+<br />Updated information about EES EU-Schengen entry requirements ('Entry requirements' page). 
 
 **2 December 2026**
 <br />New information about drone activity and emergency alerts in Lithuania (see ‘Drone activity’ on the ‘Safety and security’ page).

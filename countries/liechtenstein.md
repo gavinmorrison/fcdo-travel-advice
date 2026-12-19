@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 11 August 2026*
+*Last reviewed by FCDO: 18 December 2026*
 
 [View current FCDO travel advice for Liechtenstein](https://www.gov.uk/foreign-travel-advice/liechtenstein)
 
 ## Change History
 
 ### 2026
+
+**18 December 2026**
+<br />Updated information about EES EU-Schengen entry requirements ('Entry requirements' page). 
 
 **11 August 2026**
 <br />Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page). 

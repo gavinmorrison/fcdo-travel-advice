@@ -1,14 +1,19 @@
-# Colombia 🟡
+# Colombia ⚠️
+
+FCDO advises against all travel to parts of Colombia.
 
 FCDO advises against all but essential travel to parts of Colombia.
 
-*Last reviewed by FCDO: 23 November 2026*
+*Last reviewed by FCDO: 18 December 2026*
 
 [View current FCDO travel advice for Colombia](https://www.gov.uk/foreign-travel-advice/colombia)
 
 ## Change History
 
 ### 2026
+
+**18 December 2026**
+<br />FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de Ibirico.  FCDO continues to advise against all but essential travel to other parts of Colombia ('Warnings and insurance' page).
 
 **23 November 2026**
 <br />Removal of information about the the temporary deployment of security forces in the city of Cucuta (‘Warnings and Insurance’ page).
