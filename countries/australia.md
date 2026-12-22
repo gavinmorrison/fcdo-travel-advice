@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 4 December 2026*
+*Last reviewed by FCDO: 21 December 2026*
 
 [View current FCDO travel advice for Australia](https://www.gov.uk/foreign-travel-advice/australia)
 
 ## Change History
 
 ### 2026
+
+**21 December 2026**
+<br />Removal of information about heightened police presence ('Warnings and insurance' page).
 
 **4 December 2026**
 <br />Updated information about heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack (‘Warnings and insurance’ page).

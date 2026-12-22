@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to parts of Georgia.
 
-*Last reviewed by FCDO: 12 December 2026*
+*Last reviewed by FCDO: 21 December 2026*
 
 [View current FCDO travel advice for Georgia](https://www.gov.uk/foreign-travel-advice/georgia)
 
 ## Change History
 
 ### 2026
+
+**21 December 2026**
+<br />Updated information about transitional arrangements regarding the law banning surrogacy for foreign couples (‘Safety and security’ page)
 
 **12 December 2026**
 <br />Information added that the Georgian Parliament adopted a law banning surrogacy for foreign couples on 10 December (‘Safety and security’ page) 

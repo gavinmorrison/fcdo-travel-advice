@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to parts of Philippines.
 
-*Last reviewed by FCDO: 15 July 2026*
+*Last reviewed by FCDO: 21 December 2026*
 
 [View current FCDO travel advice for Philippines](https://www.gov.uk/foreign-travel-advice/philippines)
 
 ## Change History
 
 ### 2026
+
+**21 December 2026**
+<br />Updated information about the Mayon Volcano alert level (‘Safety and security’ page).
 
 **15 July 2026**
 <br />Information about typhoon season (‘Warnings and insurance’ page).
