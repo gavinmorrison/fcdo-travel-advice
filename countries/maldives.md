@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 14 December 2026*
+*Last reviewed by FCDO: 23 December 2026*
 
 [View current FCDO travel advice for Maldives](https://www.gov.uk/foreign-travel-advice/maldives)
 
 ## Change History
 
 ### 2026
+
+**23 December 2026**
+<br />Updated information about illegal drugs penalties, including reference to the death penalty ('Safety and security' page).
 
 **14 December 2026**
 <br />Removal of information about Cyclone Kaani. 

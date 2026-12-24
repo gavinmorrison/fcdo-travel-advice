@@ -4,13 +4,16 @@ FCDO advises against all travel to parts of Pakistan.
 
 FCDO advises against all but essential travel to parts of Pakistan.
 
-*Last reviewed by FCDO: 10 December 2026*
+*Last reviewed by FCDO: 23 December 2026*
 
 [View current FCDO travel advice for Pakistan](https://www.gov.uk/foreign-travel-advice/pakistan)
 
 ## Change History
 
 ### 2026
+
+**23 December 2026**
+<br />New information about political activity and updated information about dual nationals (‘Safety and security’ and ‘Getting help’ pages).
 
 **10 December 2026**
 <br />New information about increased security presence in Karachi (‘Warnings and Insurance’ page)

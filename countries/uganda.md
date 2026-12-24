@@ -2,13 +2,18 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 6 November 2026*
+*Last reviewed by FCDO: 23 December 2026*
 
 [View current FCDO travel advice for Uganda](https://www.gov.uk/foreign-travel-advice/uganda)
 
 ## Change History
 
 ### 2026
+
+**23 December 2026**
+<br />Updated link to Ugandan Ministry of Health guidance on information about precautionary measures in response to the Ebola outbreak in the region (‘Health’ page).
+
+
 
 **6 November 2026**
 <br />Updated information about precautionary measures in response to the Ebola outbreak in the region (‘Health’ page).

@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2026-12-23 08:36 UTC*
+*Last updated: 2026-12-24 08:35 UTC*
 
 ## Usage
 

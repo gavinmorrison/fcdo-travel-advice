@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 21 September 2026*
+*Last reviewed by FCDO: 23 December 2026*
 
 [View current FCDO travel advice for Sri Lanka](https://www.gov.uk/foreign-travel-advice/sri-lanka)
 
 ## Change History
 
 ### 2026
+
+**23 December 2026**
+<br />This travel advice has been reviewed for accuracy with changes made throughout, including Detention and prison sentences, Using cameras, binoculars and drones in secure areas, Religion, Road travel and Taxis and Tuk Tuks ('Safety and security' page).
 
 **21 September 2026**
 <br />Addition of information about heavy rainfall, flooding and landslides (‘Warnings and insurance’ page)

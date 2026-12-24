@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 18 December 2026*
+*Last reviewed by FCDO: 23 December 2026*
 
 [View current FCDO travel advice for Slovakia](https://www.gov.uk/foreign-travel-advice/slovakia)
 
 ## Change History
 
 ### 2026
+
+**23 December 2026**
+<br />Addition of Mountain Rescue emergency service number in Slovakia ('Getting help' page).
 
 **18 December 2026**
 <br />Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
