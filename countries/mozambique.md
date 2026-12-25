@@ -4,13 +4,16 @@ FCDO advises against all travel to parts of Mozambique.
 
 FCDO advises against all but essential travel to parts of Mozambique.
 
-*Last reviewed by FCDO: 20 August 2026*
+*Last reviewed by FCDO: 24 December 2026*
 
 [View current FCDO travel advice for Mozambique](https://www.gov.uk/foreign-travel-advice/mozambique)
 
 ## Change History
 
 ### 2026
+
+**24 December 2026**
+<br /> FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential travel to other parts of Mozambique (‘Warnings and insurance’ and ‘Regional risks’ pages).
 
 **20 August 2026**
 <br />New information about requirement for Electronic Travel Authorisation (ETA) ('Entry requirements' page).
