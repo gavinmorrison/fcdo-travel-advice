@@ -71,7 +71,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Cook Islands, Tokelau and Niue](countries/cook-islands-tokelau-and-niue.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Costa Rica](countries/costa-rica.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Croatia](countries/croatia.md) | No specific FCDO travel advisories are currently active. |
-| 🟡 | [Cuba](countries/cuba.md) | FCDO advises against all but essential travel to Cuba. |
+| 🔴 | [Cuba](countries/cuba.md) | FCDO advises against all travel to Cuba. |
 | 🟢 | [Curaçao](countries/curacao.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Cyprus](countries/cyprus.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Czechia](countries/czechia.md) | No specific FCDO travel advisories are currently active. |
@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2026-12-28 09:35 UTC*
+*Last updated: 2026-12-29 09:20 UTC*
 
 ## Usage
 

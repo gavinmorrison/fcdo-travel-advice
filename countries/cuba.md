@@ -1,14 +1,20 @@
-# Cuba 🟡
+# Cuba 🔴
 
-FCDO advises against all but essential travel to Cuba.
+FCDO advises against all travel to Cuba.
 
-*Last reviewed by FCDO: 25 September 2026*
+*Last reviewed by FCDO: 28 December 2026*
 
 [View current FCDO travel advice for Cuba](https://www.gov.uk/foreign-travel-advice/cuba)
 
 ## Change History
 
 ### 2026
+
+**28 December 2026**
+<br />FCDO advises against all travel to Cuba
+
+**28 December 2026**
+<br />Information about US military action in Cuba ('Warnings and insurance')
 
 **25 September 2026**
 <br />This travel advice has been reviewed for accuracy with changes made throughout, including protests in Cuba, power outages and fuel and water shortages, travel disruption, international card transactions, travel insurance, visa requirements, travelling to the USA from Cuba, taking money into Cuba, crime, money, taxis, emergency medical numbers and healthcare in Cuba (‘Warnings and insurance’, ‘Entry requirements’, ‘Safety and security’ and ‘Health’ pages).

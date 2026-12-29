@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Bangladesh.
 
-*Last reviewed by FCDO: 14 December 2026*
+*Last reviewed by FCDO: 28 December 2026*
 
 [View current FCDO travel advice for Bangladesh](https://www.gov.uk/foreign-travel-advice/bangladesh)
 
 ## Change History
 
 ### 2026
+
+**28 December 2026**
+<br />Information on the risks related to an increase in political unrest in parts of Bangladesh (‘Warnings and insurance’ and 'Safety and Security' pages)
 
 **14 December 2026**
 <br /> Updated information about the political situation and Ramadan ('Safety and Security' page)
