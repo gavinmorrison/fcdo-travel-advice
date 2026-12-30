@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 19 December 2026*
+*Last reviewed by FCDO: 29 December 2026*
 
 [View current FCDO travel advice for Japan](https://www.gov.uk/foreign-travel-advice/japan)
 
 ## Change History
 
 ### 2026
+
+**29 December 2026**
+<br />Removal of information about Earthquake in Hokkaido and northeastern Japan ('Warnings and insurance' page).
 
 **19 December 2026**
 <br />Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures ('Warnings and insurance' page)
