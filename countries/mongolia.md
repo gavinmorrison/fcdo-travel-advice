@@ -2,13 +2,16 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 7 August 2026*
+*Last reviewed by FCDO: 30 December 2026*
 
 [View current FCDO travel advice for Mongolia](https://www.gov.uk/foreign-travel-advice/mongolia)
 
 ## Change History
 
 ### 2026
+
+**30 December 2026**
+<br />Updated information about visiting Mongolia without a visa for tourism purposes (see ‘Visa requirements’ on the ‘Entry requirements’ page).
 
 **7 August 2026**
 <br />New information on fuel shortages in Mongolia (‘Warnings and insurance’ page).

@@ -2,13 +2,16 @@
 
 FCDO advises against all travel to Cuba.
 
-*Last reviewed by FCDO: 28 December 2026*
+*Last reviewed by FCDO: 30 December 2026*
 
 [View current FCDO travel advice for Cuba](https://www.gov.uk/foreign-travel-advice/cuba)
 
 ## Change History
 
 ### 2026
+
+**30 December 2026**
+<br />Updated information about leaving Cuba (‘Warnings and insurance’ page).
 
 **28 December 2026**
 <br />FCDO advises against all travel to Cuba
