@@ -2,13 +2,16 @@
 
 FCDO advises against all but essential travel to parts of Peru.
 
-*Last reviewed by FCDO: 26 November 2026*
+*Last reviewed by FCDO: 31 December 2026*
 
 [View current FCDO travel advice for Peru](https://www.gov.uk/foreign-travel-advice/peru)
 
 ## Change History
 
 ### 2026
+
+**31 December 2026**
+<br />New information about national emergencies declared in response to El Niño (‘ Warnings and insurance’ page).
 
 **26 November 2026**
 <br />Removal of information about Pope Leo XIV’s visit to Peru.

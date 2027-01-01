@@ -4,13 +4,16 @@ FCDO advises against all travel to parts of Israel.
 
 FCDO advises against all but essential travel to parts of Israel.
 
-*Last reviewed by FCDO: 1 December 2026*
+*Last reviewed by FCDO: 31 December 2026*
 
 [View current FCDO travel advice for Israel](https://www.gov.uk/foreign-travel-advice/israel)
 
 ## Change History
 
 ### 2026
+
+**31 December 2026**
+<br />Update on political protests across Israel ('Warnings and insurance' page). 
 
 **1 December 2026**
 <br />Updated information about location of recent violent incidents (‘Regional risks’ page).
