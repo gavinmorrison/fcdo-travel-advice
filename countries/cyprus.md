@@ -2,13 +2,19 @@
 
 No specific FCDO travel advisories are currently active.
 
-*Last reviewed by FCDO: 1 December 2026*
+*Last reviewed by FCDO: 1 January 2027*
 
 [View current FCDO travel advice for Cyprus](https://www.gov.uk/foreign-travel-advice/cyprus)
 
 ## Change History
 
-### 2026
+### 2027
+
+**1 January 2027**
+<br />Information about renewed military strikes, the risk of further escalation in the Middle East and potential travel disruption (‘Warnings and insurance’ page). 
+
+<details>
+<summary><strong>2026</strong> (10 updates)</summary>
 
 **1 December 2026**
 <br />New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). 
@@ -39,6 +45,8 @@ No specific FCDO travel advisories are currently active.
 
 **14 January 2026**
 <br />There is a heightened risk of regional tension. Escalation could lead to travel disruption and other unanticipated impacts (‘Warnings and insurance’ page).
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (10 updates)</summary>

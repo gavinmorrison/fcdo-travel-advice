@@ -36,7 +36,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Australia](countries/australia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Austria](countries/austria.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Azerbaijan](countries/azerbaijan.md) | FCDO advises against all travel to parts of Azerbaijan.<br />FCDO advises against all but essential travel to parts of Azerbaijan. |
-| 🟢 | [Bahrain](countries/bahrain.md) | No specific FCDO travel advisories are currently active. |
+| 🟡 | [Bahrain](countries/bahrain.md) | FCDO advises against all but essential travel to Bahrain. |
 | 🟡 | [Bangladesh](countries/bangladesh.md) | FCDO advises against all but essential travel to parts of Bangladesh. |
 | 🟢 | [Barbados](countries/barbados.md) | No specific FCDO travel advisories are currently active. |
 | 🔴 | [Belarus](countries/belarus.md) | FCDO advises against all travel to Belarus. |
@@ -118,20 +118,20 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🔴 | [Iran](countries/iran.md) | FCDO advises against all travel to Iran. |
 | ⚠️ | [Iraq](countries/iraq.md) | FCDO advises against all travel to parts of Iraq.<br />FCDO advises against all but essential travel to parts of Iraq. |
 | 🟢 | [Ireland](countries/ireland.md) | No specific FCDO travel advisories are currently active. |
-| ⚠️ | [Israel](countries/israel.md) | FCDO advises against all travel to parts of Israel.<br />FCDO advises against all but essential travel to parts of Israel. |
+| ⚠️ | [Israel](countries/israel.md) | FCDO advises against all travel to parts of Israel.<br />FCDO advises against all but essential travel to Israel. |
 | 🟢 | [Italy](countries/italy.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Jamaica](countries/jamaica.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Japan](countries/japan.md) | No specific FCDO travel advisories are currently active. |
-| ⚠️ | [Jordan](countries/jordan.md) | FCDO advises against all travel to parts of Jordan. |
+| ⚠️ | [Jordan](countries/jordan.md) | FCDO advises against all travel to parts of Jordan.<br />FCDO advises against all but essential travel to Jordan. |
 | 🟢 | [Kazakhstan](countries/kazakhstan.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Kenya](countries/kenya.md) | FCDO advises against all travel to parts of Kenya.<br />FCDO advises against all but essential travel to parts of Kenya. |
 | 🟢 | [Kiribati](countries/kiribati.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Kosovo](countries/kosovo.md) | No specific FCDO travel advisories are currently active. |
-| 🟢 | [Kuwait](countries/kuwait.md) | No specific FCDO travel advisories are currently active. |
+| 🟡 | [Kuwait](countries/kuwait.md) | FCDO advises against all but essential travel to Kuwait. |
 | 🟢 | [Kyrgyzstan](countries/kyrgyzstan.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Laos](countries/laos.md) | FCDO advises against all but essential travel to parts of Laos. |
 | 🟢 | [Latvia](countries/latvia.md) | No specific FCDO travel advisories are currently active. |
-| ⚠️ | [Lebanon](countries/lebanon.md) | FCDO advises against all travel to parts of Lebanon.<br />FCDO advises against all but essential travel to parts of Lebanon. |
+| ⚠️ | [Lebanon](countries/lebanon.md) | FCDO advises against all travel to parts of Lebanon.<br />FCDO advises against all but essential travel to Lebanon. |
 | 🟢 | [Lesotho](countries/lesotho.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Liberia](countries/liberia.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Libya](countries/libya.md) | FCDO advises against all travel to parts of Libya.<br />FCDO advises against all but essential travel to parts of Libya. |
@@ -174,7 +174,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Oman](countries/oman.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Pakistan](countries/pakistan.md) | FCDO advises against all travel to parts of Pakistan.<br />FCDO advises against all but essential travel to parts of Pakistan. |
 | 🟢 | [Palau](countries/palau.md) | No specific FCDO travel advisories are currently active. |
-| ⚠️ | [Palestine](countries/palestine.md) | FCDO advises against all travel to parts of Palestine.<br />FCDO advises against all but essential travel to parts of Palestine. |
+| ⚠️ | [Palestine](countries/palestine.md) | FCDO advises against all travel to parts of Palestine.<br />FCDO advises against all but essential travel to Palestine. |
 | 🟢 | [Panama](countries/panama.md) | No specific FCDO travel advisories are currently active. |
 | 🟡 | [Papua New Guinea](countries/papua-new-guinea.md) | FCDO advises against all but essential travel to parts of Papua New Guinea. |
 | 🟢 | [Paraguay](countries/paraguay.md) | No specific FCDO travel advisories are currently active. |
@@ -183,14 +183,14 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [Pitcairn Island](countries/pitcairn-island.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Poland](countries/poland.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Portugal](countries/portugal.md) | No specific FCDO travel advisories are currently active. |
-| 🟢 | [Qatar](countries/qatar.md) | No specific FCDO travel advisories are currently active. |
+| 🟡 | [Qatar](countries/qatar.md) | FCDO advises against all but essential travel to Qatar. |
 | 🟢 | [Romania](countries/romania.md) | No specific FCDO travel advisories are currently active. |
 | 🔴 | [Russia](countries/russia.md) | FCDO advises against all travel to Russia. |
 | 🟡 | [Rwanda](countries/rwanda.md) | FCDO advises against all but essential travel to parts of Rwanda. |
 | 🟢 | [Réunion](countries/reunion.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Samoa](countries/samoa.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [San Marino](countries/san-marino.md) | No specific FCDO travel advisories are currently active. |
-| ⚠️ | [Saudi Arabia](countries/saudi-arabia.md) | FCDO advises against all travel to parts of Saudi Arabia.<br />FCDO advises against all but essential travel to parts of Saudi Arabia. |
+| ⚠️ | [Saudi Arabia](countries/saudi-arabia.md) | FCDO advises against all travel to parts of Saudi Arabia.<br />FCDO advises against all but essential travel to Saudi Arabia. |
 | 🟢 | [Senegal](countries/senegal.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Serbia](countries/serbia.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Seychelles](countries/seychelles.md) | No specific FCDO travel advisories are currently active. |
@@ -237,7 +237,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 | 🟢 | [USA](countries/usa.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Uganda](countries/uganda.md) | No specific FCDO travel advisories are currently active. |
 | ⚠️ | [Ukraine](countries/ukraine.md) | FCDO advises against all travel to parts of Ukraine.<br />FCDO advises against all but essential travel to parts of Ukraine. |
-| 🟢 | [United Arab Emirates](countries/united-arab-emirates.md) | No specific FCDO travel advisories are currently active. |
+| 🟡 | [United Arab Emirates](countries/united-arab-emirates.md) | FCDO advises against all but essential travel to United Arab Emirates. |
 | 🟢 | [Uruguay](countries/uruguay.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Uzbekistan](countries/uzbekistan.md) | No specific FCDO travel advisories are currently active. |
 | 🟢 | [Vanuatu](countries/vanuatu.md) | No specific FCDO travel advisories are currently active. |
@@ -251,7 +251,7 @@ The table below is automatically updated daily at 2 AM UTC via GitHub Actions:
 
 <!-- FCDO_TABLE_END -->
 
-*Last updated: 2027-01-01 09:33 UTC*
+*Last updated: 2027-01-02 08:57 UTC*
 
 ## Usage
 

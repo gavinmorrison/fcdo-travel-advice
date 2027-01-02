@@ -2,13 +2,24 @@
 
 FCDO advises against all travel to parts of Jordan.
 
-*Last reviewed by FCDO: 18 November 2026*
+FCDO advises against all but essential travel to Jordan.
+
+*Last reviewed by FCDO: 2 January 2027*
 
 [View current FCDO travel advice for Jordan](https://www.gov.uk/foreign-travel-advice/jordan)
 
 ## Change History
 
-### 2026
+### 2027
+
+**2 January 2027**
+<br />Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page).
+
+**1 January 2027**
+<br />FCDO now advises against all but essential travel to Jordan and continues to advise against all travel to parts of Jordan. Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page).
+
+<details>
+<summary><strong>2026</strong> (24 updates)</summary>
 
 **18 November 2026**
 <br />Updated information about regional tensions, demonstrations and mass gatherings, and incidents of terrorism (‘Warnings and insurance’ and ‘Safety and security’ pages). 
@@ -85,6 +96,8 @@ FCDO advises against all travel to parts of Jordan.
 
 **14 January 2026**
 <br />There is a heightened risk of regional tension. Escalation could lead to travel disruption and other unanticipated impacts (‘Warnings and insurance’ page).
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (16 updates)</summary>

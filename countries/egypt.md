@@ -4,13 +4,19 @@ FCDO advises against all travel to parts of Egypt.
 
 FCDO advises against all but essential travel to parts of Egypt.
 
-*Last reviewed by FCDO: 4 December 2026*
+*Last reviewed by FCDO: 1 January 2027*
 
 [View current FCDO travel advice for Egypt](https://www.gov.uk/foreign-travel-advice/egypt)
 
 ## Change History
 
-### 2026
+### 2027
+
+**1 January 2027**
+<br />Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page). 
+
+<details>
+<summary><strong>2026</strong> (9 updates)</summary>
 
 **4 December 2026**
 <br />New information about recent cases of illness affecting British nationals returning from Egypt ('Health' page).
@@ -38,6 +44,8 @@ FCDO advises against all but essential travel to parts of Egypt.
 
 **14 January 2026**
 <br />There is a heightened risk of regional tension. Escalation could lead to travel disruption and other unanticipated impacts (‘Warnings and insurance’ page).
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (12 updates)</summary>

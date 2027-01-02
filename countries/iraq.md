@@ -4,13 +4,19 @@ FCDO advises against all travel to parts of Iraq.
 
 FCDO advises against all but essential travel to parts of Iraq.
 
-*Last reviewed by FCDO: 22 December 2026*
+*Last reviewed by FCDO: 1 January 2027*
 
 [View current FCDO travel advice for Iraq](https://www.gov.uk/foreign-travel-advice/iraq)
 
 ## Change History
 
-### 2026
+### 2027
+
+**1 January 2027**
+<br />Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page).                 
+
+<details>
+<summary><strong>2026</strong> (15 updates)</summary>
 
 **22 December 2026**
 <br />Updated emergency services contact details in Iraq and the Kurdistan region of Iraq (‘Health’ and 'Getting help' pages).
@@ -58,6 +64,8 @@ FCDO advises against all but essential travel to parts of Iraq.
 
 **14 January 2026**
 <br />There is a heightened risk of regional tension. Escalation could lead to travel disruption and other unanticipated impacts (‘Warnings and insurance’ page).
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (11 updates)</summary>

@@ -2,13 +2,19 @@
 
 FCDO advises against all travel to Iran.
 
-*Last reviewed by FCDO: 18 November 2026*
+*Last reviewed by FCDO: 1 January 2027*
 
 [View current FCDO travel advice for Iran](https://www.gov.uk/foreign-travel-advice/iran)
 
 ## Change History
 
-### 2026
+### 2027
+
+**1 January 2027**
+<br />Updated information that UK staff have been temporarily withdrawn from Iran due to the security situation. Our embassy continues to operate remotely. We continue to advise against all travel to Iran. ('Warnings and insurance' page)
+
+<details>
+<summary><strong>2026</strong> (13 updates)</summary>
 
 **18 November 2026**
 <br />Updated information about regional tensions (‘Warnings and insurance’ page).
@@ -50,6 +56,8 @@ FCDO advises against all travel to Iran.
 
 **7 January 2026**
 <br />New information about risks of protests (‘Warnings and insurance’ page). 
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (13 updates)</summary>

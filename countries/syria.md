@@ -2,13 +2,19 @@
 
 FCDO advises against all travel to Syria.
 
-*Last reviewed by FCDO: 18 November 2026*
+*Last reviewed by FCDO: 1 January 2027*
 
 [View current FCDO travel advice for Syria](https://www.gov.uk/foreign-travel-advice/syria)
 
 ## Change History
 
-### 2026
+### 2027
+
+**1 January 2027**
+<br />Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page).
+
+<details>
+<summary><strong>2026</strong> (7 updates)</summary>
 
 **18 November 2026**
 <br />Updated information about regional tensions (See ‘Warnings and insurance’ page).
@@ -34,6 +40,8 @@ FCDO advises against all travel to Syria.
 
 **14 January 2026**
 <br />There is a heightened risk of regional tension. Escalation could lead to travel disruption and other unanticipated impacts (‘Warnings and insurance’ page).
+
+</details>
 
 <details>
 <summary><strong>2025</strong> (8 updates)</summary>
